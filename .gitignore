@@ -1,0 +1,10 @@
+# Ignorar caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar archivos CSV masivos (se reproducen con generador_datos.py)
+datos/personas_10k.csv
+datos/personas_100k.csv
+datos/personas_500k.csv
+datos/personas_1M.csv
